@@ -1,0 +1,13 @@
+# Python environment and notebook checkpoints
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Local input and SQLite files
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqbpro
+
+.DS_Store
